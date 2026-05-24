@@ -1,0 +1,6 @@
+{
+  "name": "NoiseCustom Studio",
+  "description": "Landing page modern, clean, dan bold untuk jasa custom kaos satuan dan brand package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
